@@ -1,0 +1,43 @@
+{
+  "title": "新手教师 · 课外拓展总指南",
+  "subtitle": "在 Wonders 课本之外，每周再用 2–3 次、每次 30–45 分钟带孩子拓展。不必像在教室里赶进度。",
+  "principles": [
+    "课外以「听说互动」为主，写字练一点即可；二年级听读往往超前于书写。",
+    "每次只盯 1 个英语目标 + 1 个跨学科趣味点，不要复制课本 Day1–5 全套。",
+    "多用孩子熟悉的生活场景（家、小区、公园、厨房），把 Essential Question 问出来。",
+    "卡壳时先给中文思路，再教孩子用简单英语词拼凑；不要突然长时间中文讲课。",
+    "拓展阅读/视频是加分项；没做完不必内疚，下周可续。"
+  ],
+  "weeklyPlan": {
+    "sessions": 2,
+    "minutesPerSession": "35–45",
+    "suggestedSlots": ["周三晚：口语 + 拓展阅读", "周六上午：动手项目 + 短写/画画"]
+  },
+  "sessionTemplate": [
+    { "step": 1, "name": "Warm-up 3 分钟", "detail": "复习 3 个课本词或上周句子；拍手拼读一个 phonics 组合。" },
+    { "step": 2, "name": "Talk 10–15 分钟", "detail": "围绕本周 EQ 问 4–5 个问题；孩子用短语回答即可，教师复述成完整句作示范。" },
+    { "step": 3, "name": "Explore 15–20 分钟", "detail": "阅读课外书/看视频/做手工；强调观察和描述，不追求抄写量。" },
+    { "step": 4, "name": "Create 8–10 分钟", "detail": "画一张图、写 2–3 句、或录 20 秒口语；只批改一处（拼写或标点）。" },
+    { "step": 5, "name": "Close 2 分钟", "detail": "孩子用一句话说「今天我学到了…」；教师点名表扬一个具体行为。" }
+  ],
+  "whenChildStuck": [
+    { "situation": "不愿开口", "do": "改选择题：「Is your family more like A or B?」先指图再说话。" },
+    { "situation": "单词全认识但不会写", "do": "口头拼读 + 用手指/air write；课外作文允许画画代替部分词。" },
+    { "situation": "阅读太难", "do": "家长先读一段；孩子只接龙读粉红色短句或 repeat after you。" },
+    { "situation": "一次课超时", "do": "Explore 和 Create 可拆到第二次；Talk 部分不要省。" }
+  ],
+  "freePlatforms": [
+    { "label": "Storyline Online（演员朗读绘本）", "url": "https://storylineonline.net/" },
+    { "label": "Nat Geo Kids", "url": "https://kids.nationalgeographic.com/" },
+    { "label": "PBS Kids", "url": "https://pbskids.org/" },
+    { "label": "BBC Bitesize KS1 English", "url": "https://www.bbc.co.uk/bitesize/subjects/zgkw2hv" },
+    { "label": "British Council LearnEnglish Kids", "url": "https://learnenglishkids.britishcouncil.org/" },
+    { "label": "Starfall（拼读游戏）", "url": "https://www.starfall.com/h/" },
+    { "label": "ReadWorks（教师注册免费短文）", "url": "https://www.readworks.org/" },
+    { "label": "NASA Space Place（天空/地球主题）", "url": "https://spaceplace.nasa.gov/" }
+  ],
+  "materialsCupboard": [
+    "世界地图/地球仪", "便利贴", "索引卡（单词卡）", "计时器", "录音手机",
+    "放大镜（自然观察）", "尺子", "旧杂志（剪贴）", "信封/小盒（采购游戏）"
+  ]
+}

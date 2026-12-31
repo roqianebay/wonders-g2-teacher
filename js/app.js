@@ -1,4 +1,13 @@
 import { mountTextbooksAdmin, mountWeekTextPanel } from "./pdf-reader.js";
+import {
+  getUnitEnrichmentBlock,
+  getWeekEnrichment,
+  loadGuide,
+  loadUnitEnrichment,
+  renderGuideHtml,
+  renderUnitEnrichmentHtml,
+  renderWeekEnrichmentHtml,
+} from "./enrichment.js";
 
 const UNIT_COLORS = ["#2563eb", "#7c3aed", "#059669", "#d97706", "#dc2626", "#0891b2"];
 
@@ -34,6 +43,8 @@ function parseHash() {
     state.view = "materials";
   } else if (parts[0] === "textbooks") {
     state.view = "textbooks";
+  } else if (parts[0] === "guide") {
+    state.view = "guide";
   } else {
     state.view = "home";
   }
@@ -106,6 +117,7 @@ function renderSidebar() {
     { path: "home", label: "首页概览" },
     { path: "materials", label: "教材清单" },
     { path: "textbooks", label: "教材 PDF" },
+    { path: "guide", label: "课外拓展指南" },
     { path: "template", label: "五日课流程" },
     { path: "resources", label: "官方与免费资源" },
   ];
@@ -171,6 +183,11 @@ function renderHome() {
     ${searchBlock}
     <h3 class="section-title">按单元浏览</h3>
     <div class="card-grid">${cards}</div>
+    <div class="panel" style="margin-bottom:1rem">
+      <h3 style="margin-top:0">新手课外拓展</h3>
+      <p class="meta">每周 2 次、每次约 40 分钟的课外教案已与课本周次对齐。</p>
+      <button type="button" class="btn btn-primary" data-nav="guide">打开课外拓展总指南 →</button>
+    </div>
     <h3 class="section-title">上课前 checklist</h3>
     <div class="panel checklist">
       ${curriculum.checklistBeforeClass
@@ -181,6 +198,10 @@ function renderHome() {
         .join("")}
     </div>
   `;
+}
+
+function renderGuide() {
+  return `<div id="guide-root"><p class="meta">加载课外拓展指南…</p></div>`;
 }
 
 function renderTextbooks() {
@@ -286,6 +307,7 @@ function renderUnit(unitId) {
       <p class="meta">${escapeHtml(unit.bigIdea)}</p>
       <p class="meta">${escapeHtml(unit.genre)} · ${escapeHtml(unit.teBook)}</p>
     </div>
+    <div class="panel enrich-unit-panel" id="unit-enrich-root" data-unit-id="${unit.id}"></div>
     <div class="card-grid">${weeks}</div>
   `;
 }
@@ -319,6 +341,12 @@ function renderWeek(unitId, weekInUnit) {
     </div>
 
     <div class="panel no-print" id="week-text-root"></div>
+
+    <div class="panel no-print enrich-panel" id="week-enrich-root" data-unit-id="${unitId}" data-week-id="${weekInUnit}">
+      <h3>课外拓展 · 手把手教案</h3>
+      <p class="meta">与课本配合，不重复课堂精读；完整指南见侧边栏「课外拓展指南」。</p>
+      <div id="week-enrich-body"><p class="meta">加载中…</p></div>
+    </div>
 
     <div class="panel detail-grid">
       <div class="detail-box"><h4>课文 Text selections</h4><ul>${w.texts.map((t) => `<li>${escapeHtml(t)}</li>`).join("")}</ul></div>
@@ -378,6 +406,9 @@ function render() {
     case "textbooks":
       html = renderTextbooks();
       break;
+    case "guide":
+      html = renderGuide();
+      break;
     case "resources":
       html = renderResources();
       break;
@@ -403,6 +434,18 @@ function render() {
 }
 
 async function afterRender() {
+  if (state.view === "guide") {
+    const root = document.getElementById("guide-root");
+    if (root) root.innerHTML = renderGuideHtml(await loadGuide());
+  }
+  if (state.view === "unit" && state.unitId) {
+    const uroot = document.getElementById("unit-enrich-root");
+    if (uroot) {
+      const unitsData = await loadUnitEnrichment();
+      const block = getUnitEnrichmentBlock(unitsData, state.unitId);
+      uroot.innerHTML = `<h3>本单元课外主题拓展</h3>${renderUnitEnrichmentHtml(block)}`;
+    }
+  }
   if (state.view === "textbooks") {
     const admin = document.getElementById("textbooks-admin-root");
     if (admin) await mountTextbooksAdmin(admin);
@@ -422,6 +465,11 @@ async function afterRender() {
           texts: w.texts,
         });
       }
+    }
+    const ebody = document.getElementById("week-enrich-body");
+    if (m && ebody) {
+      const wk = await getWeekEnrichment(Number(m[1]), Number(m[2]));
+      ebody.innerHTML = renderWeekEnrichmentHtml(wk);
     }
   }
 }

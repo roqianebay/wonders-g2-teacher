@@ -1,0 +1,2992 @@
+{
+  "weeks": {
+    "u1-w1": {
+      "essentialQuestionZh": "世界各地的家庭有哪些相同与不同？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Maria Celebrates Brazil, Paired: Families Around the World；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Visualizing",
+            "Inflectional endings",
+            "Statements, questions, commands, exclamations"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：世界各地的家庭有哪些相同与不同？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：贴世界地图，标出中国和一个南美/欧洲国家贴纸。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：画「我家的 dinner time」小画，写 1 句 We eat together."
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「世界各地的家庭有哪些相同与不同？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：This Is How We Do It 选读 2 页对比饮食。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Statements, questions, commands, exclamations"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "拼读翻翻卡",
+        "how": "用 Starfall 或课本 phonics 页 5 分钟；只练当周拼读规律。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u1-w2": {
+      "essentialQuestionZh": "世界各地的家庭有哪些相同与不同？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Families Look Alike, Paired: Families Around the World；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Sentence types",
+            "Inquiry keywords",
+            "Four sentence types"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：世界各地的家庭有哪些相同与不同？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：贴世界地图，标出中国和一个南美/欧洲国家贴纸。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：画「我家的 dinner time」小画，写 1 句 We eat together."
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「世界各地的家庭有哪些相同与不同？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：This Is How We Do It 选读 2 页对比饮食。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Four sentence types"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "拼读翻翻卡",
+        "how": "用 Starfall 或课本 phonics 页 5 分钟；只练当周拼读规律。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u1-w3": {
+      "essentialQuestionZh": "朋友之间如何相互依赖？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Friends Help Friends Learn, Paired: Little Flap Learns to Fly；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Visualizing",
+            "Root words",
+            "Root words"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：朋友之间如何相互依赖？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：贴世界地图，标出中国和一个南美/欧洲国家贴纸。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：画「我家的 dinner time」小画，写 1 句 We eat together."
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「朋友之间如何相互依赖？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：This Is How We Do It 选读 2 页对比饮食。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Root words"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "词根小游戏",
+        "how": "准备 4 张卡：root + un-/re-；拼组新词并画图。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u1-w4": {
+      "essentialQuestionZh": "朋友之间如何相互依赖？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Friends Help, Paired: The Enormous Turnip；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Subjects and predicates",
+            "Informal inquiry",
+            "Subjects & predicates"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：朋友之间如何相互依赖？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：贴世界地图，标出中国和一个南美/欧洲国家贴纸。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：画「我家的 dinner time」小画，写 1 句 We eat together."
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「朋友之间如何相互依赖？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：This Is How We Do It 选读 2 页对比饮食。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Subjects & predicates"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "拼读翻翻卡",
+        "how": "用 Starfall 或课本 phonics 页 5 分钟；只练当周拼读规律。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u1-w5": {
+      "essentialQuestionZh": "我们如何照顾动物？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Animals Need Our Care, Paired: Taking Care of Pepper；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Text features (photos, captions)",
+            "Root words",
+            "Root words"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：我们如何照顾动物？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：贴世界地图，标出中国和一个南美/欧洲国家贴纸。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：画「我家的 dinner time」小画，写 1 句 We eat together."
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「我们如何照顾动物？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：This Is How We Do It 选读 2 页对比饮食。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Root words"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "词根小游戏",
+        "how": "准备 4 张卡：root + un-/re-；拼组新词并画图。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u1-w6": {
+      "essentialQuestionZh": "我们如何照顾动物？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Animal Needs, Paired: Animal Needs；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Expanding sentences",
+            "Survey",
+            "Combining subjects & predicates"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：我们如何照顾动物？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：贴世界地图，标出中国和一个南美/欧洲国家贴纸。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：画「我家的 dinner time」小画，写 1 句 We eat together."
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「我们如何照顾动物？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：This Is How We Do It 选读 2 页对比饮食。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Combining subjects & predicates"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "拼读翻翻卡",
+        "how": "用 Starfall 或课本 phonics 页 5 分钟；只练当周拼读规律。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u2-w1": {
+      "essentialQuestionZh": "后代与父母有哪些相似之处？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Baby Animals, Paired: Eagles and Eaglets；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Diagrams & labels",
+            "Homographs",
+            "Homographs"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：后代与父母有哪些相似之处？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：用玩具动物摆一个栖息地角落，拍一张照片。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：做「像父母的小 collage」：贴亲子相似点照片或简笔画。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「后代与父母有哪些相似之处？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：分级读物动物宝宝主题 1 本。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Homographs"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "拼读翻翻卡",
+        "how": "用 Starfall 或课本 phonics 页 5 分钟；只练当周拼读规律。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u2-w2": {
+      "essentialQuestionZh": "后代与父母有哪些相似之处？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Baby Animals, Paired: From Caterpillar to Butterfly；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Singular/plural nouns",
+            "Sources",
+            "Singular & plural nouns"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：后代与父母有哪些相似之处？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：用玩具动物摆一个栖息地角落，拍一张照片。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：做「像父母的小 collage」：贴亲子相似点照片或简笔画。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「后代与父母有哪些相似之处？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：分级读物动物宝宝主题 1 本。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Singular & plural nouns"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "单复数 Hunt",
+        "how": "在家找 5 样东西，说单数/复数并写 s 的发音 /s/ /z/ /ɪz/。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u2-w3": {
+      "essentialQuestionZh": "故事里的动物能教会我们什么？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Animals in Stories, Paired: The Boy Who Cried Wolf；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Fable structure",
+            "Predictions",
+            "Antonyms"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：故事里的动物能教会我们什么？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：用玩具动物摆一个栖息地角落，拍一张照片。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：做「像父母的小 collage」：贴亲子相似点照片或简笔画。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「故事里的动物能教会我们什么？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：分级读物动物宝宝主题 1 本。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Antonyms"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "同义/反义配对",
+        "how": "冰箱贴写 big/small/happy/sad，孩子配对并说 sentence。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u2-w4": {
+      "essentialQuestionZh": "故事里的动物能教会我们什么？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Animals in Stories, Paired: Friends Cinderella and Friends；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Irregular plural nouns",
+            "Cite sources",
+            "Irregular plurals"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：故事里的动物能教会我们什么？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：用玩具动物摆一个栖息地角落，拍一张照片。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：做「像父母的小 collage」：贴亲子相似点照片或简笔画。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「故事里的动物能教会我们什么？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：分级读物动物宝宝主题 1 本。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Irregular plurals"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "单复数 Hunt",
+        "how": "在家找 5 样东西，说单数/复数并写 s 的发音 /s/ /z/ /ɪz/。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u2-w5": {
+      "essentialQuestionZh": "不同动物栖息地有哪些特点？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Animal Habitats, Paired: A Prairie Guard Dog；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Subheadings & bold print",
+            "Suffixes",
+            "Suffixes"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：不同动物栖息地有哪些特点？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：用玩具动物摆一个栖息地角落，拍一张照片。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：做「像父母的小 collage」：贴亲子相似点照片或简笔画。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「不同动物栖息地有哪些特点？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：分级读物动物宝宝主题 1 本。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Suffixes"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "拼读翻翻卡",
+        "how": "用 Starfall 或课本 phonics 页 5 分钟；只练当周拼读规律。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u2-w6": {
+      "essentialQuestionZh": "不同动物栖息地有哪些特点？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Animal Habitats, Paired: At Home in the River；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Possessive nouns",
+            "Research notes",
+            "Singular & plural possessives"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：不同动物栖息地有哪些特点？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：用玩具动物摆一个栖息地角落，拍一张照片。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：做「像父母的小 collage」：贴亲子相似点照片或简笔画。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「不同动物栖息地有哪些特点？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：分级读物动物宝宝主题 1 本。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Singular & plural possessives"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "单复数 Hunt",
+        "how": "在家找 5 样东西，说单数/复数并写 s 的发音 /s/ /z/ /ɪz/。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u3-w1": {
+      "essentialQuestionZh": "人们如何帮助社区？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Ways People Help, Paired: Lighting Lives；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Text features",
+            "Synonyms",
+            "Synonyms"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：人们如何帮助社区？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：观察今晚天空 5 分钟，记 3 个英文词 cloud/moon/star。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：天气图标转盘：用纸盘粘 sunny/rainy 标签。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「人们如何帮助社区？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：Gail Gibbons 天气或月亮任一本选段。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Synonyms"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "同义/反义配对",
+        "how": "冰箱贴写 big/small/happy/sad，孩子配对并说 sentence。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u3-w2": {
+      "essentialQuestionZh": "人们如何帮助社区？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Ways People Help, Paired: Lighting Lives；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Action verbs present/past",
+            "Primary sources",
+            "Action verbs tenses"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：人们如何帮助社区？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：观察今晚天空 5 分钟，记 3 个英文词 cloud/moon/star。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：天气图标转盘：用纸盘粘 sunny/rainy 标签。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「人们如何帮助社区？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：Gail Gibbons 天气或月亮任一本选段。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Action verbs tenses"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "动作接龙",
+        "how": "家长说 I am ___. 孩子接 You are ___. 换 6 个动词。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u3-w3": {
+      "essentialQuestionZh": "天空里能看到什么？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Look at the Sky, Paired: Starry Night；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Point of view",
+            "Sequencing",
+            "Compound words"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：天空里能看到什么？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：观察今晚天空 5 分钟，记 3 个英文词 cloud/moon/star。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：天气图标转盘：用纸盘粘 sunny/rainy 标签。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「天空里能看到什么？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：Gail Gibbons 天气或月亮任一本选段。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Compound words"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "拼读翻翻卡",
+        "how": "用 Starfall 或课本 phonics 页 5 分钟；只练当周拼读规律。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u3-w4": {
+      "essentialQuestionZh": "天空里能看到什么？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Look at the Sky, Paired: Day to Night；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Verb tenses & agreement",
+            "Research plan",
+            "Past/future tense; subject-verb agreement"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：天空里能看到什么？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：观察今晚天空 5 分钟，记 3 个英文词 cloud/moon/star。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：天气图标转盘：用纸盘粘 sunny/rainy 标签。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「天空里能看到什么？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：Gail Gibbons 天气或月亮任一本选段。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Past/future tense; subject-verb agreement"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "动作接龙",
+        "how": "家长说 I am ___. 孩子接 You are ___. 换 6 个动词。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u3-w5": {
+      "essentialQuestionZh": "天气如何影响我们？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Weather Alert, Paired: Tornado!；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Character/setting/events",
+            "Main idea",
+            "Antonyms"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：天气如何影响我们？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：观察今晚天空 5 分钟，记 3 个英文词 cloud/moon/star。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：天气图标转盘：用纸盘粘 sunny/rainy 标签。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「天气如何影响我们？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：Gail Gibbons 天气或月亮任一本选段。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Antonyms"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "同义/反义配对",
+        "how": "冰箱贴写 big/small/happy/sad，孩子配对并说 sentence。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u3-w6": {
+      "essentialQuestionZh": "天气如何影响我们？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Weather Alert, Paired: Can You Predict the Weather?；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Have/has/had",
+            "Partner research",
+            "Verb have"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：天气如何影响我们？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：观察今晚天空 5 分钟，记 3 个英文词 cloud/moon/star。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：天气图标转盘：用纸盘粘 sunny/rainy 标签。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「天气如何影响我们？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：Gail Gibbons 天气或月亮任一本选段。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Verb have"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "动作接龙",
+        "how": "家长说 I am ___. 孩子接 You are ___. 换 6 个动词。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u4-w1": {
+      "essentialQuestionZh": "世界各地的孩子有何不同？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Our Culture Makes Us Special, Paired: Happy New Year!；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Point of view",
+            "Similes",
+            "Similes"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：世界各地的孩子有何不同？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：用面团或黏土做一座小山，浇水模拟侵蚀。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：画 Earth change before/after 两格漫画。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「世界各地的孩子有何不同？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：世界文化绘本选 1 个国家节日页。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Similes"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "拼读翻翻卡",
+        "how": "用 Starfall 或课本 phonics 页 5 分钟；只练当周拼读规律。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u4-w2": {
+      "essentialQuestionZh": "世界各地的孩子有何不同？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Our Culture Special, Paired: Games Around the World；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Linking & helping verbs",
+            "Chart sources",
+            "Linking/helping verbs"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：世界各地的孩子有何不同？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：用面团或黏土做一座小山，浇水模拟侵蚀。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：画 Earth change before/after 两格漫画。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「世界各地的孩子有何不同？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：世界文化绘本选 1 个国家节日页。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Linking/helping verbs"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "动作接龙",
+        "how": "家长说 I am ___. 孩子接 You are ___. 换 6 个动词。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u4-w3": {
+      "essentialQuestionZh": "地球如何变化？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Earth Changes, Paired: Into the Sea；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Subheadings",
+            "Cause & effect",
+            "Context clues"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：地球如何变化？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：用面团或黏土做一座小山，浇水模拟侵蚀。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：画 Earth change before/after 两格漫画。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「地球如何变化？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：世界文化绘本选 1 个国家节日页。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Context clues"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "拼读翻翻卡",
+        "how": "用 Starfall 或课本 phonics 页 5 分钟；只练当周拼读规律。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u4-w4": {
+      "essentialQuestionZh": "地球如何变化？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Earth Changes, Paired: To the Rescue；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Irregular verbs & contractions",
+            "Sequence drawings",
+            "Contractions with not"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：地球如何变化？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：用面团或黏土做一座小山，浇水模拟侵蚀。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：画 Earth change before/after 两格漫画。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「地球如何变化？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：世界文化绘本选 1 个国家节日页。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Contractions with not"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "拼读翻翻卡",
+        "how": "用 Starfall 或课本 phonics 页 5 分钟；只练当周拼读规律。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u4-w5": {
+      "essentialQuestionZh": "世界不同地区为何各不相同？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Different Places, Paired: Alaska: A Special Place；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Maps & keys",
+            "Compound words",
+            "Compound words"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：世界不同地区为何各不相同？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：用面团或黏土做一座小山，浇水模拟侵蚀。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：画 Earth change before/after 两格漫画。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「世界不同地区为何各不相同？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：世界文化绘本选 1 个国家节日页。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Compound words"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "拼读翻翻卡",
+        "how": "用 Starfall 或课本 phonics 页 5 分钟；只练当周拼读规律。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u4-w6": {
+      "essentialQuestionZh": "世界不同地区为何各不相同？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Different Places, Paired: African Savannas；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Conjunctions",
+            "Compound sentences",
+            "Conjunctions"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：世界不同地区为何各不相同？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：用面团或黏土做一座小山，浇水模拟侵蚀。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：画 Earth change before/after 两格漫画。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「世界不同地区为何各不相同？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：世界文化绘本选 1 个国家节日页。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Conjunctions"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "拼读翻翻卡",
+        "how": "用 Starfall 或课本 phonics 页 5 分钟；只练当周拼读规律。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u5-w1": {
+      "essentialQuestionZh": "英雄做什么？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Our Heroes, Paired: Cesar Chavez；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Biography features",
+            "Summarizing",
+            "Synonyms"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：英雄做什么？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：角色扮演：超市排队、操场分享玩具两种情境。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：Hero badge：写 I can help by ___ on a star cutout."
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「英雄做什么？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：传记绘本 5 分钟共读。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Synonyms"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "同义/反义配对",
+        "how": "冰箱贴写 big/small/happy/sad，孩子配对并说 sentence。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u5-w2": {
+      "essentialQuestionZh": "英雄做什么？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Our Heroes, Paired: The Prince's Frog；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Pronoun types",
+            "Paraphrase research",
+            "Subject/object/possessive pronouns"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：英雄做什么？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：角色扮演：超市排队、操场分享玩具两种情境。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：Hero badge：写 I can help by ___ on a star cutout."
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「英雄做什么？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：传记绘本 5 分钟共读。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Subject/object/possessive pronouns"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "单复数 Hunt",
+        "how": "在家找 5 样东西，说单数/复数并写 s 的发音 /s/ /z/ /ɪz/。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u5-w3": {
+      "essentialQuestionZh": "好公民会做什么？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Being a Good Citizen, Paired: A Difficult Decision；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Point of view",
+            "First person",
+            "I/my/me/mine; suffixes"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：好公民会做什么？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：角色扮演：超市排队、操场分享玩具两种情境。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：Hero badge：写 I can help by ___ on a star cutout."
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「好公民会做什么？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：传记绘本 5 分钟共读。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：I/my/me/mine; suffixes"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "拼读翻翻卡",
+        "how": "用 Starfall 或课本 phonics 页 5 分钟；只练当周拼读规律。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u5-w4": {
+      "essentialQuestionZh": "好公民会做什么？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Being a Good Citizen, Paired: Helping to Make Smiles；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Pronoun-verb agreement",
+            "Reflexive pronouns",
+            "Reflexive & possessive pronouns"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：好公民会做什么？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：角色扮演：超市排队、操场分享玩具两种情境。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：Hero badge：写 I can help by ___ on a star cutout."
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「好公民会做什么？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：传记绘本 5 分钟共读。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Reflexive & possessive pronouns"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "单复数 Hunt",
+        "how": "在家找 5 样东西，说单数/复数并写 s 的发音 /s/ /z/ /ɪz/。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u5-w5": {
+      "essentialQuestionZh": "人们如何和睦相处？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Cooperation Works!, Paired: Soccer Friends；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Problem/solution",
+            "Idioms",
+            "Idioms (figurative language)"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：人们如何和睦相处？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：角色扮演：超市排队、操场分享玩具两种情境。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：Hero badge：写 I can help by ___ on a star cutout."
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「人们如何和睦相处？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：传记绘本 5 分钟共读。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Idioms (figurative language)"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "拼读翻翻卡",
+        "how": "用 Starfall 或课本 phonics 页 5 分钟；只练当周拼读规律。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u5-w6": {
+      "essentialQuestionZh": "人们如何和睦相处？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Cooperation Works!, Paired: Bully-Free Zone；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Contractions with be",
+            "Interviews",
+            "Contractions (be + pronoun)"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：人们如何和睦相处？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：角色扮演：超市排队、操场分享玩具两种情境。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：Hero badge：写 I can help by ___ on a star cutout."
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「人们如何和睦相处？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：传记绘本 5 分钟共读。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Contractions (be + pronoun)"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "单复数 Hunt",
+        "how": "在家找 5 样东西，说单数/复数并写 s 的发音 /s/ /z/ /ɪz/。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u6-w1": {
+      "essentialQuestionZh": "我们如何使用金钱？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Money Matters, Paired: The Life of a Dollar Bill；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Graphs & subheadings",
+            "Main idea of paragraph",
+            "Main idea / key sentences"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：我们如何使用金钱？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：关掉一盏灯 10 分钟，谈 save energy。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：设计神话人物面具，写一句 moral lesson。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「我们如何使用金钱？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：货币/能源主题科普短片 + 口头 retell。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Main idea / key sentences"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "拼读翻翻卡",
+        "how": "用 Starfall 或课本 phonics 页 5 分钟；只练当周拼读规律。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u6-w2": {
+      "essentialQuestionZh": "我们如何使用金钱？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Money Matters, Paired: King Midas and the Golden Touch；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Adjectives & demonstratives",
+            "Flowchart",
+            "This/that/these/those; adjectives"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：我们如何使用金钱？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：关掉一盏灯 10 分钟，谈 save energy。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：设计神话人物面具，写一句 moral lesson。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「我们如何使用金钱？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：货币/能源主题科普短片 + 口头 retell。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：This/that/these/those; adjectives"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "拼读翻翻卡",
+        "how": "用 Starfall 或课本 phonics 页 5 分钟；只练当周拼读规律。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u6-w3": {
+      "essentialQuestionZh": "神话帮助我们理解什么？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Plant Myths and Facts, Paired: The Starry Asters；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Elements of drama",
+            "Theme",
+            "Idioms"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：神话帮助我们理解什么？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：关掉一盏灯 10 分钟，谈 save energy。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：设计神话人物面具，写一句 moral lesson。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「神话帮助我们理解什么？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：货币/能源主题科普短片 + 口头 retell。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Idioms"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "拼读翻翻卡",
+        "how": "用 Starfall 或课本 phonics 页 5 分钟；只练当周拼读规律。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u6-w4": {
+      "essentialQuestionZh": "神话帮助我们理解什么？",
+      "bridgeToTextbook": "课本主攻：Shared Read: Plant Myths and Facts, Paired: A Pumpkin Plant；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Comparative/superlative adjectives",
+            "Labeled diagrams",
+            "Comparative & superlative"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：神话帮助我们理解什么？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：关掉一盏灯 10 分钟，谈 save energy。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：设计神话人物面具，写一句 moral lesson。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「神话帮助我们理解什么？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：货币/能源主题科普短片 + 口头 retell。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Comparative & superlative"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "拼读翻翻卡",
+        "how": "用 Starfall 或课本 phonics 页 5 分钟；只练当周拼读规律。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u6-w5": {
+      "essentialQuestionZh": "我们如何使用能源？",
+      "bridgeToTextbook": "课本主攻：Shared Read: We Need Energy, Paired: Pedal Power；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Text features",
+            "Author's purpose",
+            "Paragraph main idea"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：我们如何使用能源？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：关掉一盏灯 10 分钟，谈 save energy。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：设计神话人物面具，写一句 moral lesson。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「我们如何使用能源？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：货币/能源主题科普短片 + 口头 retell。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Paragraph main idea"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "拼读翻翻卡",
+        "how": "用 Starfall 或课本 phonics 页 5 分钟；只练当周拼读规律。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    },
+    "u6-w6": {
+      "essentialQuestionZh": "我们如何使用能源？",
+      "bridgeToTextbook": "课本主攻：Shared Read: We Need Energy, Paired: The Power of Water；课外不重复精读，只做口语与项目延伸。",
+      "sessions": [
+        {
+          "title": "课外课 A：围绕本周主题聊天 + 动手",
+          "durationMin": 40,
+          "supplies": [
+            "纸",
+            "彩笔",
+            "课本/workshop 本周那一页照片或打印（可选）"
+          ],
+          "englishTargets": [
+            "Prepositions & phrases",
+            "Reliable sources",
+            "Prepositions"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "Warm-up：指着课本封面问本周 Essential Question 的中文版：我们如何使用能源？"
+            },
+            {
+              "who": "教师",
+              "text": "Talk：按「对话卡」问 3 轮，孩子答不出就给二选一。"
+            },
+            {
+              "who": "孩子",
+              "text": "Explore：关掉一盏灯 10 分钟，谈 save energy。"
+            },
+            {
+              "who": "一起",
+              "text": "Create：设计神话人物面具，写一句 moral lesson。"
+            },
+            {
+              "who": "教师",
+              "text": "Close：录 15 秒音频或视频，孩子说一句 This week I learned about..."
+            }
+          ],
+          "talkCards": [
+            "用中文先聊：「我们如何使用能源？」在孩子生活里对应什么？",
+            "请孩子指图/实物回答，再给 1–2 个英文关键词。",
+            "家长完整说一遍英文短答，邀请跟读（不强迫）。",
+            "换一个小问题：What about you? / What about our home?"
+          ]
+        },
+        {
+          "title": "课外课 B：周末拓展阅读/视听",
+          "durationMin": 35,
+          "supplies": [
+            "图书馆书或平板",
+            "耳机"
+          ],
+          "steps": [
+            {
+              "who": "教师",
+              "text": "选读：货币/能源主题科普短片 + 口头 retell。家长先读，孩子跟读黄色高亮句。"
+            },
+            {
+              "who": "教师",
+              "text": "Nat Geo Kids / PBS：搜索本单元主题（见单元页 video 关键词），只看 1 段 3–5 分钟。"
+            },
+            {
+              "who": "孩子",
+              "text": "画「今天学到的一个新 fact」并口头用英语说 1 句。"
+            },
+            {
+              "who": "教师",
+              "text": "Optional 写字：用课本 grammar 点造 2 句（写在 index card）。如：Prepositions"
+            },
+            {
+              "who": "一起",
+              "text": "把 card 贴在冰箱或单词墙，下周 Warm-up 先复习。"
+            }
+          ]
+        }
+      ],
+      "phonicsPlay": {
+        "title": "拼读翻翻卡",
+        "how": "用 Starfall 或课本 phonics 页 5 分钟；只练当周拼读规律。"
+      },
+      "parentTip": "若孩子当天作业已很多，只做「课外课 A」的 Talk + Close 两步也算完成。"
+    }
+  }
+}

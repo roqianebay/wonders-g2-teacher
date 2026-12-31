@@ -1,0 +1,142 @@
+{
+  "units": [
+    {
+      "unitId": 1,
+      "themeZh": "家庭、朋友、照顾动物",
+      "monthProject": {
+        "title": "我家的「朋友互助」相册",
+        "steps": [
+          "全家各选 3 张照片：学习、玩耍、互助各一张。",
+          "孩子用英语标 3 个标签：learn / play / help（可家长代写）。",
+          "最后做 1 分钟介绍：This is my family. We help each other when..."
+        ]
+      },
+      "crossCurricular": {
+        "social": "对比不同国家礼仪：问候方式、餐桌习惯（对照巴西、日本、墨西哥图片即可）。",
+        "science": "宠物需求三角：food, water, shelter, love；对比野生动物 vs 宠物。",
+        "art": "为「理想中的朋友」画人物卡，背面写一句 kind sentence。"
+      },
+      "bookBasket": [
+        { "title": "The Family Book", "author": "Todd Parr", "why": "多元家庭形态，口语讨论友好" },
+        { "title": "Because of Winn-Dixie", "author": "Kate DiCamillo", "why": "朋友与社区；可章节听读" },
+        { "title": "National Geographic Kids: Cats vs Dogs", "author": "NG Kids", "why": "照应照顾动物周" }
+      ],
+      "videoSearchTerms": ["National Geographic Kids families around the world", "how to care for a pet kids"]
+    },
+    {
+      "unitId": 2,
+      "themeZh": "生命成长、动物故事、栖息地",
+      "monthProject": {
+        "title": "生命周期轮子（Life Cycle Wheel）",
+        "steps": [
+          "选青蛙、蝴蝶或鸟类一种。",
+          "圆盘分 4 段画阶段，英语标注 egg / young / adult 等。",
+          "用转盘向家人讲解 Offspring are like parents because..."
+        ]
+      },
+      "crossCurricular": {
+        "science": "小区观鸟/昆虫日志 5 天；只记 date + one detail 英文词。",
+        "literacy": "改编寓言：换主角动物，保留 lesson learned。",
+        "geography": "做「栖息地彩蛋盒」：沙漠/河流/草原黏土或色纸象征。"
+      },
+      "bookBasket": [
+        { "title": "From Tadpole to Frog", "author": "Scholastic Reader", "why": "照应毛毛虫周" },
+        { "title": "Fables（任意绘本版）", "author": "Aesop illustrated", "why": "对照 The Boy Who Cried Wolf" },
+        { "title": "What If You Had Animal Ears?", "author": "Sandra Markle", "why": "身体适应趣味" }
+      ],
+      "videoSearchTerms": ["SciShow Kids life cycle", "habitats for kids desert river"]
+    },
+    {
+      "unitId": 3,
+      "themeZh": "社区、天空、天气",
+      "monthProject": {
+        "title": "小小气象员两周日志",
+        "steps": [
+          "每天记录：sunny / cloudy / rainy + temperature feel (hot/cold)。",
+          "画一张 sky map：早晨 vs 傍晚有何不同。",
+          "写短文：How does weather affect what I wear?"
+        ]
+      },
+      "crossCurricular": {
+        "social": "采访一位社区工作者（保安、护士、老师）用 3 个英文问题。",
+        "science": "月相贴纸日历（不必精确，培养观察习惯）。",
+        "art": "夜空油画棒 + 写一句 Starry Night feeling sentence。"
+      },
+      "bookBasket": [
+        { "title": "Cloudy With a Chance of Meatballs", "author": "Judi Barrett", "why": "天气想象" },
+        { "title": "Community Helpers 系列", "author": "各类分级读物", "why": "职业词汇" },
+        { "title": "The Moon Book", "author": "Gail Gibbons", "why": "天空主题" }
+      ],
+      "videoSearchTerms": ["PBS Kids weather", "NASA kids solar system"]
+    },
+    {
+      "unitId": 4,
+      "themeZh": "文化、地球变化、地貌",
+      "monthProject": {
+        "title": "世界地标明信片套装",
+        "steps": [
+          "选 4 个国家：各画一张「假想明信片」。",
+          "正面地标，背面 2 句：This place is different because...",
+          "在地图上贴紙连接中国与其他国家。"
+        ]
+      },
+      "crossCurricular": {
+        "science": "火山苏打实验；用英语说 cause and effect 一句话。",
+        "social": "节日对比表：中国春节 vs 文中 Happy New Year 文化。",
+        "math": "测量雨量杯一周；链接 Earth changes。"
+      },
+      "bookBasket": [
+        { "title": "National Geographic Kids: World Atlas", "author": "NG Kids", "why": "地图素养" },
+        { "title": "If You Lived in the Time of Earthquakes", "author": "祖国版先查馆配", "why": "地球变化" },
+        { "title": "This Is How We Do It", "author": "Matt Lamothe", "why": "全球儿童日常" }
+      ],
+      "videoSearchTerms": ["National Geographic Kids earthquakes", "cultures around the world children"]
+    },
+    {
+      "unitId": 5,
+      "themeZh": "英雄、公民、合作",
+      "monthProject": {
+        "title": "班级/家庭 Kindness Chain",
+        "steps": [
+          "每次观察到合作行为，写一条 kindness link（英文半句即可）。",
+          "链条挂满后读给全家听 Good citizens...",
+          "选一位现实英雄做简易 biography poster。"
+        ]
+      },
+      "crossCurricular": {
+        "social": "模拟投票选「游戏规则」；练 fair / unfair 讨论。",
+        "sel": "反欺凌 role-play：use your words / ask an adult。",
+        "writing": "给英雄写 thank-you note 模板填空。"
+      },
+      "bookBasket": [
+        { "title": "I Am Rosa Parks", "author": "Brad Meltzer", "why": "照应 Cesar Chavez 传记周" },
+        { "title": "What Should Danny Do?", "author": "Ganit & Adir Levy", "why": "公民选择" },
+        { "title": "Enemy Pie", "author": "Derek Munson", "why": "合作与友谊" }
+      ],
+      "videoSearchTerms": ["kid president be awesome", "teamwork stories for kids"]
+    },
+    {
+      "unitId": 6,
+      "themeZh": "金钱、神话、能源",
+      "monthProject": {
+        "title": "家庭能源审计 + 储蓄罐",
+        "steps": [
+          "走一圈家：找 5 个耗电/用水点，贴 save energy 提示签。",
+          "设 3 元级储蓄目标，讨论 need vs want。",
+          "改编神话 3 幕小话剧，加 plant myth 元素可选。"
+        ]
+      },
+      "crossCurricular": {
+        "science": "比较 LED vs 普通灯泡触感温度；Pedal Power 联系骑车发电玩具。",
+        "math": "超市比价游戏：Which is a better buy? 练口语即可。",
+        "drama": "用围巾演 King Midas；讨论 greed 一词。"
+      },
+      "bookBasket": [
+        { "title": "One Cent, Two Cents...", "author": "Bonnie Worth", "why": "货币概念" },
+        { "title": "The Empty Pot", "author": "Demi", "why": "神话品德" },
+        { "title": "Energy Island", "author": "Allan Drummond", "why": "可再生能源故事" }
+      ],
+      "videoSearchTerms": ["SciShow Kids money", "renewable energy kids myth stories"]
+    }
+  ]
+}
