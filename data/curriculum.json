@@ -1,0 +1,595 @@
+{
+  "meta": {
+    "title": "Wonders Grade 2 Teacher Hub",
+    "titleZh": "Wonders 二年级教师备课中心",
+    "editionNote": "进度与课文对照参考公开学区进度表（St. Paul Clark / California Wonders）。页码以 Reading/Writing Workshop 学生书为准；若使用 2023 National 版请核对封面与 ISBN。",
+    "disclaimer": "本站为课程导航与备课流程整理，不托管 McGraw Hill 教材 PDF。教师用书与电子资源请通过学校 ConnectED 或正版渠道获取。"
+  },
+  "materials": [
+    { "id": "rww", "en": "Reading/Writing Workshop", "zh": "读写工作坊（主课学生书）", "role": "每周 Shared Read、词汇、拼读、写作入门" },
+    { "id": "la", "en": "Literature Anthology", "zh": "文学选读", "role": "长篇精读、Close Reading Companion" },
+    { "id": "te", "en": "Teacher Edition", "zh": "教师用书（6 本/年级）", "role": "完整日教案、提问、分层小组" },
+    { "id": "ira", "en": "Interactive Read Aloud", "zh": "互动朗读", "role": "主题导入；教师朗读、学生讨论" },
+    { "id": "lr", "en": "Leveled Readers", "zh": "分层读物", "role": "Approaching / On / Beyond / ELL" },
+    { "id": "yt", "en": "Your Turn Practice", "zh": "Your Turn 练习册", "role": "课后巩固" },
+    { "id": "ps", "en": "Phonics & Spelling", "zh": "拼读与拼写", "role": "Word Work" },
+    { "id": "gr", "en": "Grammar", "zh": "语法", "role": "每日语法 mini-lesson" },
+    { "id": "trb", "en": "Teacher's Resource Book", "zh": "教师资源书", "role": "Decodable、游戏、口语测" }
+  ],
+  "officialLinks": [
+    { "label": "McGraw Hill 官方样册（G2）", "url": "https://qalv.mheducation.com/prek-12/states/california/literacy/previously-approved/samples.html" },
+    { "label": "Wonders 项目支持", "url": "https://qalv.mheducation.com/prek-12/program-support/browse/ela/wonders.html" },
+    { "label": "建议进度与教案说明", "url": "https://qalv.mheducation.com/prek-12/support/knowledge/wonders-maravillas-suggested-lesson-plans-and-pacing-guides.html" },
+    { "label": "G2 教师资源书（Decodable 等，课堂可复印）", "url": "http://tosa411.weebly.com/uploads/8/3/6/7/83678960/grade_2_teachers_resource_book__1_.pdf" },
+    { "label": "Fullerton 120 分钟课堂安排 PDF", "url": "https://resources.finalsite.net/images/v1752067218/fullertonsdorg/bfegaqzg9li9zngrl5ot/sample_pacing_guides__lesson_plans___combination_class_resources.pdf" },
+    { "label": "St. Paul Clark G2 学年进度表", "url": "https://stpaulclark.com/page/academics/elementary/pacing-guides/english-language-arts/second-grade-ela-pacing-guide.pdf" }
+  ],
+  "dayTemplate": {
+    "title": "标准五日课（约 120 分钟/日 · Whole + Small Group）",
+    "days": [
+      {
+        "day": 1,
+        "label": "Day 1",
+        "blocks": [
+          "Build Background + Oral Language（读写坊导入）",
+          "Word Work（含 Spelling Pretest）",
+          "Vocabulary",
+          "Shared Read：Close Reading 示范",
+          "Writing Fluency / Write to Sources",
+          "Grammar Mini-Lesson",
+          "Small Groups ×2（Approaching / On / Beyond + 可选 ELL）"
+        ]
+      },
+      {
+        "day": 2,
+        "label": "Day 2",
+        "blocks": [
+          "Listening Comprehension 或 IRA",
+          "Phonics / Spelling 深化",
+          "Shared Read 续读",
+          "Writing",
+          "Grammar",
+          "Small Groups：Leveled Reader 或技能课"
+        ]
+      },
+      {
+        "day": 3,
+        "label": "Day 3",
+        "blocks": [
+          "Literature Anthology 开篇",
+          "Word Work",
+          "Close Reading Companion",
+          "Writing Workshop",
+          "Grammar",
+          "Small Groups"
+        ]
+      },
+      {
+        "day": 4,
+        "label": "Day 4",
+        "blocks": [
+          "Literature Anthology 精读完成",
+          "Paired Read",
+          "阅读策略复习",
+          "Genre Writing / 分析性写作",
+          "Grammar",
+          "Small Groups"
+        ]
+      },
+      {
+        "day": 5,
+        "label": "Day 5",
+        "blocks": [
+          "Weekly Assessment / Selection Tests",
+          "Spelling / High-Frequency 复习",
+          "Research & Inquiry 或 Unit Project（偶数周）",
+          "写作定稿与分享",
+          "Small Groups 补差"
+        ]
+      }
+    ]
+  },
+  "units": [
+    {
+      "id": 1,
+      "bigIdea": "How do families and friends learn, grow, and help one another?",
+      "bigIdeaZh": "家人与朋友如何一起学习、成长并互相帮助？",
+      "genre": "Realistic Fiction, Narrative Nonfiction",
+      "teBook": "Teacher Edition Unit 1",
+      "weeks": [
+        {
+          "weekInYear": 2,
+          "weekInUnit": 1,
+          "texts": ["Shared Read: Maria Celebrates Brazil", "Paired: Families Around the World"],
+          "essentialQuestion": "How are families around the world the same and different?",
+          "essentialQuestionZh": "世界各地的家庭有哪些相同与不同？",
+          "skills": ["Visualizing", "Inflectional endings", "Story elements"],
+          "grammar": "Statements, questions, commands, exclamations",
+          "writing": "Realistic fiction",
+          "workshopPages": "Unit 1 Student Book 2–23",
+          "inquiry": "关键词检索 + 海报展示"
+        },
+        {
+          "weekInYear": 3,
+          "weekInUnit": 2,
+          "texts": ["Shared Read: Families Look Alike", "Paired: Families Around the World"],
+          "essentialQuestion": "How are families around the world the same and different?",
+          "essentialQuestionZh": "世界各地的家庭有哪些相同与不同？",
+          "skills": ["Sentence types", "Inquiry keywords"],
+          "grammar": "Four sentence types",
+          "writing": "Realistic fiction",
+          "workshopPages": "Unit 1 Student Book 24–43",
+          "inquiry": "Research poster"
+        },
+        {
+          "weekInYear": 4,
+          "weekInUnit": 3,
+          "texts": ["Shared Read: Friends Help Friends Learn", "Paired: Little Flap Learns to Fly"],
+          "essentialQuestion": "How do friends depend on each other?",
+          "essentialQuestionZh": "朋友之间如何相互依赖？",
+          "skills": ["Visualizing", "Root words", "Key details in illustrations"],
+          "grammar": "Root words",
+          "writing": "Fantasy fiction",
+          "workshopPages": "Unit 1 Student Book 44–65",
+          "inquiry": null
+        },
+        {
+          "weekInYear": 5,
+          "weekInUnit": 4,
+          "texts": ["Shared Read: Friends Help", "Paired: The Enormous Turnip"],
+          "essentialQuestion": "How do friends depend on each other?",
+          "essentialQuestionZh": "朋友之间如何相互依赖？",
+          "skills": ["Subjects and predicates", "Informal inquiry"],
+          "grammar": "Subjects & predicates",
+          "writing": "Fantasy fiction",
+          "workshopPages": "Unit 1 Student Book 66–83",
+          "inquiry": "Interview + illustrated list"
+        },
+        {
+          "weekInYear": 6,
+          "weekInUnit": 5,
+          "texts": ["Shared Read: Animals Need Our Care", "Paired: Taking Care of Pepper"],
+          "essentialQuestion": "How do we care for animals?",
+          "essentialQuestionZh": "我们如何照顾动物？",
+          "skills": ["Text features (photos, captions)", "Root words"],
+          "grammar": "Root words",
+          "writing": "Narrative nonfiction",
+          "workshopPages": "Unit 1 Student Book 84–105",
+          "inquiry": "Q&A about story"
+        },
+        {
+          "weekInYear": 7,
+          "weekInUnit": 6,
+          "texts": ["Shared Read: Animal Needs", "Paired: Animal Needs"],
+          "essentialQuestion": "How do we care for animals?",
+          "essentialQuestionZh": "我们如何照顾动物？",
+          "skills": ["Expanding sentences", "Survey"],
+          "grammar": "Combining subjects & predicates",
+          "writing": "Narrative nonfiction",
+          "workshopPages": "Unit 1 Student Book 106–123",
+          "inquiry": "Survey poster"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "bigIdea": "How do living things grow and change?",
+      "bigIdeaZh": "生物如何生长与变化？（动物、栖息地、生存）",
+      "genre": "Expository & Narrative Nonfiction, Fable",
+      "teBook": "Teacher Edition Unit 2",
+      "weeks": [
+        {
+          "weekInYear": 8,
+          "weekInUnit": 1,
+          "texts": ["Shared Read: Baby Animals", "Paired: Eagles and Eaglets"],
+          "essentialQuestion": "How are offspring like their parents?",
+          "essentialQuestionZh": "后代与父母有哪些相似之处？",
+          "skills": ["Diagrams & labels", "Homographs", "Re-reading"],
+          "grammar": "Homographs",
+          "writing": "Expository essay",
+          "workshopPages": "Unit 2 Student Book 2–23",
+          "inquiry": null
+        },
+        {
+          "weekInYear": 9,
+          "weekInUnit": 2,
+          "texts": ["Shared Read: Baby Animals", "Paired: From Caterpillar to Butterfly"],
+          "essentialQuestion": "How are offspring like their parents?",
+          "essentialQuestionZh": "后代与父母有哪些相似之处？",
+          "skills": ["Singular/plural nouns", "Sources"],
+          "grammar": "Singular & plural nouns",
+          "writing": "Expository essay + diagram",
+          "workshopPages": "Unit 2 Student Book 24–41",
+          "inquiry": "Diagram research"
+        },
+        {
+          "weekInYear": 10,
+          "weekInUnit": 3,
+          "texts": ["Shared Read: Animals in Stories", "Paired: The Boy Who Cried Wolf"],
+          "essentialQuestion": "What can animals in stories teach us?",
+          "essentialQuestionZh": "故事里的动物能教会我们什么？",
+          "skills": ["Fable structure", "Predictions", "Antonyms"],
+          "grammar": "Antonyms",
+          "writing": "Fable",
+          "workshopPages": "Unit 2 Student Book 42–63",
+          "inquiry": null
+        },
+        {
+          "weekInYear": 11,
+          "weekInUnit": 4,
+          "texts": ["Shared Read: Animals in Stories", "Paired: Friends Cinderella and Friends"],
+          "essentialQuestion": "What can animals in stories teach us?",
+          "essentialQuestionZh": "故事里的动物能教会我们什么？",
+          "skills": ["Irregular plural nouns", "Cite sources"],
+          "grammar": "Irregular plurals",
+          "writing": "Fable",
+          "workshopPages": "Unit 2 Student Book 64–83",
+          "inquiry": "Diagram presentation"
+        },
+        {
+          "weekInYear": 12,
+          "weekInUnit": 5,
+          "texts": ["Shared Read: Animal Habitats", "Paired: A Prairie Guard Dog"],
+          "essentialQuestion": "What are features of different animal habitats?",
+          "essentialQuestionZh": "不同动物栖息地有哪些特点？",
+          "skills": ["Subheadings & bold print", "Suffixes", "Main topic"],
+          "grammar": "Suffixes",
+          "writing": "Narrative nonfiction",
+          "workshopPages": "Unit 2 Student Book 84–105",
+          "inquiry": null
+        },
+        {
+          "weekInYear": 13,
+          "weekInUnit": 6,
+          "texts": ["Shared Read: Animal Habitats", "Paired: At Home in the River"],
+          "essentialQuestion": "What are features of different animal habitats?",
+          "essentialQuestionZh": "不同动物栖息地有哪些特点？",
+          "skills": ["Possessive nouns", "Research notes"],
+          "grammar": "Singular & plural possessives",
+          "writing": "Narrative nonfiction booklet",
+          "workshopPages": "Unit 2 Student Book 106–123",
+          "inquiry": "Notes + booklet"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "bigIdea": "How do people and nature interact?",
+      "bigIdeaZh": "人与自然如何互动？（社区、天空、天气）",
+      "genre": "Narrative Nonfiction, Fiction, Expository",
+      "teBook": "Teacher Edition Unit 3",
+      "weeks": [
+        {
+          "weekInYear": 14,
+          "weekInUnit": 1,
+          "texts": ["Shared Read: Ways People Help", "Paired: Lighting Lives"],
+          "essentialQuestion": "How can people help out their community?",
+          "essentialQuestionZh": "人们如何帮助社区？",
+          "skills": ["Text features", "Synonyms", "Author's purpose intro"],
+          "grammar": "Synonyms",
+          "writing": "Personal narrative",
+          "workshopPages": "Unit 3 Student Book 2–23",
+          "inquiry": null
+        },
+        {
+          "weekInYear": 15,
+          "weekInUnit": 2,
+          "texts": ["Shared Read: Ways People Help", "Paired: Lighting Lives"],
+          "essentialQuestion": "How can people help out their community?",
+          "essentialQuestionZh": "人们如何帮助社区？",
+          "skills": ["Action verbs present/past", "Primary sources"],
+          "grammar": "Action verbs tenses",
+          "writing": "Personal narrative + picture book",
+          "workshopPages": "Unit 3 Student Book 24–43",
+          "inquiry": "Picture book project"
+        },
+        {
+          "weekInYear": 16,
+          "weekInUnit": 3,
+          "texts": ["Shared Read: Look at the Sky", "Paired: Starry Night"],
+          "essentialQuestion": "What can we see in the sky?",
+          "essentialQuestionZh": "天空里能看到什么？",
+          "skills": ["Point of view", "Sequencing", "Compound words"],
+          "grammar": "Compound words",
+          "writing": "Fiction",
+          "workshopPages": "Unit 3 Student Book 44–65",
+          "inquiry": null
+        },
+        {
+          "weekInYear": 17,
+          "weekInUnit": 4,
+          "texts": ["Shared Read: Look at the Sky", "Paired: Day to Night"],
+          "essentialQuestion": "What can we see in the sky?",
+          "essentialQuestionZh": "天空里能看到什么？",
+          "skills": ["Verb tenses & agreement", "Research plan"],
+          "grammar": "Past/future tense; subject-verb agreement",
+          "writing": "Fiction + short report",
+          "workshopPages": "Unit 3 Student Book 66–85",
+          "inquiry": "Short report"
+        },
+        {
+          "weekInYear": 18,
+          "weekInUnit": 5,
+          "texts": ["Shared Read: Weather Alert", "Paired: Tornado!"],
+          "essentialQuestion": "How does the weather affect us?",
+          "essentialQuestionZh": "天气如何影响我们？",
+          "skills": ["Character/setting/events", "Main idea", "Antonyms"],
+          "grammar": "Antonyms",
+          "writing": "Expository essay",
+          "workshopPages": "Unit 3 Student Book 86–107",
+          "inquiry": null
+        },
+        {
+          "weekInYear": 19,
+          "weekInUnit": 6,
+          "texts": ["Shared Read: Weather Alert", "Paired: Can You Predict the Weather?"],
+          "essentialQuestion": "How does the weather affect us?",
+          "essentialQuestionZh": "天气如何影响我们？",
+          "skills": ["Have/has/had", "Partner research"],
+          "grammar": "Verb have",
+          "writing": "Expository + advertisement",
+          "workshopPages": "Unit 3 Student Book 108–125",
+          "inquiry": "Partner ad project"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "bigIdea": "How do we understand our world?",
+      "bigIdeaZh": "我们如何理解世界？（文化、地球变化、地貌）",
+      "genre": "Realistic Fiction, Expository",
+      "teBook": "Teacher Edition Unit 4",
+      "weeks": [
+        {
+          "weekInYear": 20,
+          "weekInUnit": 1,
+          "texts": ["Shared Read: Our Culture Makes Us Special", "Paired: Happy New Year!"],
+          "essentialQuestion": "How are kids around the world different?",
+          "essentialQuestionZh": "世界各地的孩子有何不同？",
+          "skills": ["Point of view", "Similes", "Compare/contrast"],
+          "grammar": "Similes",
+          "writing": "Realistic fiction",
+          "workshopPages": "Unit 4 Student Book 2–21",
+          "inquiry": null
+        },
+        {
+          "weekInYear": 21,
+          "weekInUnit": 2,
+          "texts": ["Shared Read: Our Culture Special", "Paired: Games Around the World"],
+          "essentialQuestion": "How are kids around the world different?",
+          "essentialQuestionZh": "世界各地的孩子有何不同？",
+          "skills": ["Linking & helping verbs", "Chart sources"],
+          "grammar": "Linking/helping verbs",
+          "writing": "Realistic fiction",
+          "workshopPages": "Unit 4 Student Book 22–41",
+          "inquiry": "Chart presentation"
+        },
+        {
+          "weekInYear": 22,
+          "weekInUnit": 3,
+          "texts": ["Shared Read: Earth Changes", "Paired: Into the Sea"],
+          "essentialQuestion": "How does Earth change?",
+          "essentialQuestionZh": "地球如何变化？",
+          "skills": ["Subheadings", "Cause & effect", "Context clues"],
+          "grammar": "Context clues",
+          "writing": "Expository essay",
+          "workshopPages": "Unit 4 Student Book 42–61",
+          "inquiry": null
+        },
+        {
+          "weekInYear": 23,
+          "weekInUnit": 4,
+          "texts": ["Shared Read: Earth Changes", "Paired: To the Rescue"],
+          "essentialQuestion": "How does Earth change?",
+          "essentialQuestionZh": "地球如何变化？",
+          "skills": ["Irregular verbs & contractions", "Sequence drawings"],
+          "grammar": "Contractions with not",
+          "writing": "Expository + drawing series",
+          "workshopPages": "Unit 4 Student Book 62–79",
+          "inquiry": "Illustrated sequence"
+        },
+        {
+          "weekInYear": 24,
+          "weekInUnit": 5,
+          "texts": ["Shared Read: Different Places", "Paired: Alaska: A Special Place"],
+          "essentialQuestion": "What makes different parts of the world different?",
+          "essentialQuestionZh": "世界不同地区为何各不相同？",
+          "skills": ["Maps & keys", "Compound words", "Compare/contrast"],
+          "grammar": "Compound words",
+          "writing": "Expository essay",
+          "workshopPages": "Unit 4 Student Book 80–99",
+          "inquiry": null
+        },
+        {
+          "weekInYear": 25,
+          "weekInUnit": 6,
+          "texts": ["Shared Read: Different Places", "Paired: African Savannas"],
+          "essentialQuestion": "What makes different parts of the world different?",
+          "essentialQuestionZh": "世界不同地区为何各不相同？",
+          "skills": ["Conjunctions", "Compound sentences"],
+          "grammar": "Conjunctions",
+          "writing": "Expository + poster",
+          "workshopPages": "Unit 4 Student Book 100–117",
+          "inquiry": "Poster"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "bigIdea": "What does it mean to be a good citizen?",
+      "bigIdeaZh": "成为好公民意味着什么？（英雄、责任、合作）",
+      "genre": "Biography, Fiction, Realistic Fiction",
+      "teBook": "Teacher Edition Unit 5",
+      "weeks": [
+        {
+          "weekInYear": 26,
+          "weekInUnit": 1,
+          "texts": ["Shared Read: Our Heroes", "Paired: Cesar Chavez"],
+          "essentialQuestion": "What do heroes do?",
+          "essentialQuestionZh": "英雄做什么？",
+          "skills": ["Biography features", "Summarizing", "Synonyms"],
+          "grammar": "Synonyms",
+          "writing": "Biography",
+          "workshopPages": "Unit 5 Student Book 2–21",
+          "inquiry": null
+        },
+        {
+          "weekInYear": 27,
+          "weekInUnit": 2,
+          "texts": ["Shared Read: Our Heroes", "Paired: The Prince's Frog"],
+          "essentialQuestion": "What do heroes do?",
+          "essentialQuestionZh": "英雄做什么？",
+          "skills": ["Pronoun types", "Paraphrase research"],
+          "grammar": "Subject/object/possessive pronouns",
+          "writing": "Biography poster",
+          "workshopPages": "Unit 5 Student Book 22–41",
+          "inquiry": "Paraphrase + poster"
+        },
+        {
+          "weekInYear": 28,
+          "weekInUnit": 3,
+          "texts": ["Shared Read: Being a Good Citizen", "Paired: A Difficult Decision"],
+          "essentialQuestion": "What do good citizens do?",
+          "essentialQuestionZh": "好公民会做什么？",
+          "skills": ["Point of view", "First person", "Suffixes"],
+          "grammar": "I/my/me/mine; suffixes",
+          "writing": "Realistic fiction",
+          "workshopPages": "Unit 5 Student Book 42–61",
+          "inquiry": null
+        },
+        {
+          "weekInYear": 29,
+          "weekInUnit": 4,
+          "texts": ["Shared Read: Being a Good Citizen", "Paired: Helping to Make Smiles"],
+          "essentialQuestion": "What do good citizens do?",
+          "essentialQuestionZh": "好公民会做什么？",
+          "skills": ["Pronoun-verb agreement", "Reflexive pronouns"],
+          "grammar": "Reflexive & possessive pronouns",
+          "writing": "Realistic fiction pamphlet",
+          "workshopPages": "Unit 5 Student Book 62–79",
+          "inquiry": "Pamphlet"
+        },
+        {
+          "weekInYear": 30,
+          "weekInUnit": 5,
+          "texts": ["Shared Read: Cooperation Works!", "Paired: Soccer Friends"],
+          "essentialQuestion": "How do people get along?",
+          "essentialQuestionZh": "人们如何和睦相处？",
+          "skills": ["Problem/solution", "Idioms", "Summarizing"],
+          "grammar": "Idioms (figurative language)",
+          "writing": "Fiction",
+          "workshopPages": "Unit 5 Student Book 80–99",
+          "inquiry": null
+        },
+        {
+          "weekInYear": 31,
+          "weekInUnit": 6,
+          "texts": ["Shared Read: Cooperation Works!", "Paired: Bully-Free Zone"],
+          "essentialQuestion": "How do people get along?",
+          "essentialQuestionZh": "人们如何和睦相处？",
+          "skills": ["Contractions with be", "Interviews"],
+          "grammar": "Contractions (be + pronoun)",
+          "writing": "Fiction + interview report",
+          "workshopPages": "Unit 5 Student Book 100–117",
+          "inquiry": "Interview report"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "bigIdea": "How do we use our resources wisely?",
+      "bigIdeaZh": "如何明智地使用资源？（金钱、神话、能源）",
+      "genre": "Expository, Drama/Myth",
+      "teBook": "Teacher Edition Unit 6",
+      "weeks": [
+        {
+          "weekInYear": 32,
+          "weekInUnit": 1,
+          "texts": ["Shared Read: Money Matters", "Paired: The Life of a Dollar Bill"],
+          "essentialQuestion": "How do we use money?",
+          "essentialQuestionZh": "我们如何使用金钱？",
+          "skills": ["Graphs & subheadings", "Main idea of paragraph"],
+          "grammar": "Main idea / key sentences",
+          "writing": "Research report intro",
+          "workshopPages": "Unit 6 Student Book 2–21",
+          "inquiry": null
+        },
+        {
+          "weekInYear": 33,
+          "weekInUnit": 2,
+          "texts": ["Shared Read: Money Matters", "Paired: King Midas and the Golden Touch"],
+          "essentialQuestion": "How do we use money?",
+          "essentialQuestionZh": "我们如何使用金钱？",
+          "skills": ["Adjectives & demonstratives", "Flowchart"],
+          "grammar": "This/that/these/those; adjectives",
+          "writing": "Research report",
+          "workshopPages": "Unit 6 Student Book 22–39",
+          "inquiry": "Flowchart"
+        },
+        {
+          "weekInYear": 34,
+          "weekInUnit": 3,
+          "texts": ["Shared Read: Plant Myths and Facts", "Paired: The Starry Asters"],
+          "essentialQuestion": "What do myths help us understand?",
+          "essentialQuestionZh": "神话帮助我们理解什么？",
+          "skills": ["Elements of drama", "Theme", "Idioms"],
+          "grammar": "Idioms",
+          "writing": "Expository essay",
+          "workshopPages": "Unit 6 Student Book 40–59",
+          "inquiry": null
+        },
+        {
+          "weekInYear": 35,
+          "weekInUnit": 4,
+          "texts": ["Shared Read: Plant Myths and Facts", "Paired: A Pumpkin Plant"],
+          "essentialQuestion": "What do myths help us understand?",
+          "essentialQuestionZh": "神话帮助我们理解什么？",
+          "skills": ["Comparative/superlative adjectives", "Labeled diagrams"],
+          "grammar": "Comparative & superlative",
+          "writing": "Expository essay",
+          "workshopPages": "Unit 6 Student Book 60–79",
+          "inquiry": "Diagram"
+        },
+        {
+          "weekInYear": 36,
+          "weekInUnit": 5,
+          "texts": ["Shared Read: We Need Energy", "Paired: Pedal Power"],
+          "essentialQuestion": "How do we use energy?",
+          "essentialQuestionZh": "我们如何使用能源？",
+          "skills": ["Text features", "Author's purpose"],
+          "grammar": "Paragraph main idea",
+          "writing": "Expository essay",
+          "workshopPages": "Unit 6 Student Book 80–99",
+          "inquiry": null
+        },
+        {
+          "weekInYear": 37,
+          "weekInUnit": 6,
+          "texts": ["Shared Read: We Need Energy", "Paired: The Power of Water"],
+          "essentialQuestion": "How do we use energy?",
+          "essentialQuestionZh": "我们如何使用能源？",
+          "skills": ["Prepositions & phrases", "Reliable sources"],
+          "grammar": "Prepositions",
+          "writing": "Expository + brochure",
+          "workshopPages": "Unit 6 Student Book 100–119",
+          "inquiry": "Brochure"
+        }
+      ]
+    }
+  ],
+  "checklistBeforeClass": [
+    "确认本周 Essential Question 与词汇表（学术词 + 高频词）",
+    "打印或打开 Your Turn / Phonics 对应页",
+    "选定分层读物级别（Approaching / On / Beyond）",
+    "预备 IRA 或 Build Background 图片/视频",
+    "小组课：TE 中 Approaching / On / Beyond 各 15 分钟",
+    "周五：Weekly Assessment 与 spelling post-test"
+  ],
+  "smallGroupTips": [
+    "每周至少与每个小组见面 2 次（Fullerton 建议）",
+    "Approaching：10–20 分钟技能课 + 分层读本导读",
+    "On Level：技能课 + Leveled Reader 或文学Companion",
+    "Beyond：拓展写作或文学深度讨论",
+    "ELL：可并入对应水平小组或单独口语词汇课"
+  ]
+}
