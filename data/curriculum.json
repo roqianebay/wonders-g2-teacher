@@ -3,7 +3,7 @@
     "title": "Wonders Grade 2 Teacher Hub",
     "titleZh": "Wonders 二年级教师备课中心",
     "editionNote": "进度与课文对照参考公开学区进度表（St. Paul Clark / California Wonders）。页码以 Reading/Writing Workshop 学生书为准；若使用 2023 National 版请核对封面与 ISBN。",
-    "disclaimer": "本站为课程导航与备课流程整理，不托管 McGraw Hill 教材 PDF。教师用书与电子资源请通过学校 ConnectED 或正版渠道获取。"
+    "disclaimer": "课文全文属 McGraw Hill 版权。公开页可提供你依法生成的 data/passages 正文，或使用「教材 PDF」在本机绑定正版 PDF 按页阅读；请勿在无授权时将扫描版全文提交到公开仓库。"
   },
   "materials": [
     { "id": "rww", "en": "Reading/Writing Workshop", "zh": "读写工作坊（主课学生书）", "role": "每周 Shared Read、词汇、拼读、写作入门" },

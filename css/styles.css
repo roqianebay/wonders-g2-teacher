@@ -475,6 +475,67 @@ a:hover {
   display: none !important;
 }
 
+.reader-pane {
+  margin-top: 0.75rem;
+}
+
+.reader-tabs {
+  display: flex;
+  gap: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.passage-block {
+  margin: 1rem 0;
+  padding: 1rem;
+  background: var(--bg);
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.passage-body {
+  font-family: Georgia, "Songti SC", serif;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.passage-body p {
+  margin: 0 0 0.85rem;
+}
+
+.pdf-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.75rem 0;
+}
+
+.pdf-canvas-wrap {
+  overflow: auto;
+  max-width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+}
+
+[data-theme="dark"] .pdf-canvas-wrap {
+  background: #2d3a4d;
+}
+
+.pdf-admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.pdf-admin-table th,
+.pdf-admin-table td {
+  padding: 0.6rem 0.5rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
 .print-only {
   display: none;
 }

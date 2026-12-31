@@ -1,3 +1,5 @@
+import { mountTextbooksAdmin, mountWeekTextPanel } from "./pdf-reader.js";
+
 const UNIT_COLORS = ["#2563eb", "#7c3aed", "#059669", "#d97706", "#dc2626", "#0891b2"];
 
 let curriculum = null;
@@ -30,6 +32,8 @@ function parseHash() {
     state.view = "template";
   } else if (parts[0] === "materials") {
     state.view = "materials";
+  } else if (parts[0] === "textbooks") {
+    state.view = "textbooks";
   } else {
     state.view = "home";
   }
@@ -101,6 +105,7 @@ function renderSidebar() {
   const links = [
     { path: "home", label: "首页概览" },
     { path: "materials", label: "教材清单" },
+    { path: "textbooks", label: "教材 PDF" },
     { path: "template", label: "五日课流程" },
     { path: "resources", label: "官方与免费资源" },
   ];
@@ -174,6 +179,21 @@ function renderHome() {
             `<label><input type="checkbox" data-check="pre-${idx}" /> ${escapeHtml(item)}</label>`
         )
         .join("")}
+    </div>
+  `;
+}
+
+function renderTextbooks() {
+  return `
+    <div class="hero"><h2>教材 PDF 管理</h2><p>绑定正版学生书 PDF，在每周「课文原文」中按页码阅读。</p></div>
+    <div class="panel no-print" id="textbooks-admin-root"></div>
+    <div class="panel">
+      <h3>生成可分享的「文字版」原文</h3>
+      <ol style="margin:0;padding-left:1.2rem">
+        <li>安装 <code>pip install pymupdf</code></li>
+        <li>运行 <code>python scripts/extract_passages.py --pdf 你的U1.pdf --workshop-unit 1</code></li>
+        <li>将生成的 <code>data/passages/*.json</code> 推送到 GitHub（仅在有授权时）</li>
+      </ol>
     </div>
   `;
 }
@@ -298,6 +318,8 @@ function renderWeek(unitId, weekInUnit) {
       <p><strong>${escapeHtml(w.essentialQuestionZh)}</strong></p>
     </div>
 
+    <div class="panel no-print" id="week-text-root"></div>
+
     <div class="panel detail-grid">
       <div class="detail-box"><h4>课文 Text selections</h4><ul>${w.texts.map((t) => `<li>${escapeHtml(t)}</li>`).join("")}</ul></div>
       <div class="detail-box"><h4>阅读技能</h4><ul>${w.skills.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ul></div>
@@ -353,6 +375,9 @@ function render() {
     case "materials":
       html = renderMaterials();
       break;
+    case "textbooks":
+      html = renderTextbooks();
+      break;
     case "resources":
       html = renderResources();
       break;
@@ -374,6 +399,31 @@ function render() {
 
   main.innerHTML = html;
   bindMainEvents();
+  afterRender();
+}
+
+async function afterRender() {
+  if (state.view === "textbooks") {
+    const admin = document.getElementById("textbooks-admin-root");
+    if (admin) await mountTextbooksAdmin(admin);
+  }
+  if (state.view === "week" && state.weekKey) {
+    const m = state.weekKey.match(/u(\d+)-w(\d+)/);
+    const root = document.getElementById("week-text-root");
+    if (m && root) {
+      const unitId = Number(m[1]);
+      const weekInUnit = Number(m[2]);
+      const w = getWeek(unitId, weekInUnit);
+      if (w) {
+        await mountWeekTextPanel(root, {
+          unitId,
+          weekInUnit,
+          workshopPages: w.workshopPages,
+          texts: w.texts,
+        });
+      }
+    }
+  }
 }
 
 function bindMainEvents() {

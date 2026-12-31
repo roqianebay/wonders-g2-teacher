@@ -25,6 +25,19 @@ python -m http.server 8765
 - **周视图**：五日流程切换、本地备课笔记（localStorage）
 - 全局搜索（首页）
 - 明暗主题
+- **课文原文**：文字版（`data/passages`，用脚本从正版 PDF 提取）或 PDF 按页（本机绑定，见「教材 PDF」）
+
+## 课文原文与版权
+
+McGraw Hill 教材全文受版权保护，本站**不能**代你抓取网盘扫描版并公开发布。
+
+1. **公网访客能直接看正文**：在你拥有分发权的前提下，用 `scripts/extract_passages.py` 生成 `data/passages/u*-w*.json` 并 `git push`。
+2. **仅自己或课堂用**：侧边栏 **教材 PDF** → 上传 Unit 1–6 学生书 PDF；在每周页面 **PDF 按页** 翻页（数据只存在访问者浏览器里）。
+
+```powershell
+pip install pymupdf
+python scripts/extract_passages.py --pdf "路径\ReadWrite.G2.U1.pdf" --workshop-unit 1
+```
 
 ## 部署到 GitHub Pages
 
